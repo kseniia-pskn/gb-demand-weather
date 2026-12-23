@@ -1,0 +1,21 @@
+# Design and reproduction notes
+
+## Planned analysis
+
+The research design was written before the first test evaluation. It was not publicly preregistered. The target is mean hourly National Demand in MW. Retain British civil dates for calendar features and use UTC interval starts for matching, split boundaries and day resampling. A local settlement day may have 46, 48 or 50 half-hours. Average each adjacent pair. Two-metre air temperatures are equally weighted across eight fixed locations defined in `locations.py`. Require all locations, the reference field and all three archived offsets for validation and testing. The monthly test coverage floor is 90%. No interpolation is used.
+
+- `audit.py` creates `hourly.csv`. The missing early weeks of forecast coverage in 2024 reduce validation only. All eligible development and refit hours use the reference field. `F1`, `F3`, `F7` denote 24, 72 and 168 hour offsets at valid time. ERA5 is a retrospective reference.
+- `fit.py` compares ridge and histogram gradient boosting on a common calendar design, with and without temperature. Models use local hour of week, two annual harmonic pairs, elapsed time and two holiday indicators. Temperature enters linearly, through six positive-part terms at 0–25 °C in steps of five, and through interactions with four six-hour blocks. Only ridge standardises continuous features on its fitting set. Ties favour larger ridge penalties, then for trees fewer iterations, fewer leaves and stronger regularisation. Selection uses 2024 mean absolute error (MAE). Early stopping is off. No demand history enters the primary fit.
+- `evaluate.py` calculates MAE, root mean squared error, average prediction minus demand, and average positive shortfall including zeros. The high-demand threshold is the development sample's 90th percentile. Months in the seasonal tables are local. The paired stationary bootstrap resamples circular UTC days in geometric blocks of mean 7 days, with 3 and 14 day checks. Divide joint loss sums by the resampled hours. Intervals are percentile ranges across 2,000 replicates, conditional on fitted models. Individual comparisons beyond the primary one are descriptive.
+- Sensitivities separately exclude 2020 and 2021, replace spatial means with medians, or remove trend. The additional alternate-vintage check changes the 2019–2020 demand source. Each specification repeats selection and refitting. Realised embedded generation is used only for residual diagnostics.
+
+## Exploratory analyses
+
+These checks were added after the primary evaluation. No later outcome was used to tune the main models.
+
+- `extend.py` adds an hourly interaction ridge, weekly persistence (168 UTC hours) and a separate operator comparison. The frozen functions are also applied to January–September 2026. Compare like months using the JanSep25 and JanSep26 rows. The operator comparison uses a different information set and target vintage. In the extension table subtract the column labelled “versus” from the forecast in that row.
+- `diagnostics.py` compares changes in loss between models directly. For each hour subtract the absolute error under reanalysis from the absolute error under the forecast input. The signed average is the net change. The average absolute value is the gross change. The mean absolute difference between predictions is a separate quantity. Both positive and negative contributions use the full denominator. A switch means that the two predictions straddle the fixed demand threshold, with equality assigned to the upper class. The 1,000 MW movement screen and the threshold exercise are exploratory. Neither represents an operator rule.
+- `lagged.py` adds final-vintage load at lags 48, 168 and 336 hours to both families for the one-day experiment only. It drops the first 336 training hours and repeats the grid. No issue-time vintage is assumed.
+- `check.py` uses saved predictions to recompute the primary point estimate and verify internal consistency. This is a software check. An independent review should also examine the assumptions and, ideally, implement the main comparison separately.
+
+OpenAI ChatGPT assisted with analysis design, implementation, execution and documentation. Running the repository does not require a generative model. The programs perform the numerical calculations.
