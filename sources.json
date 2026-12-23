@@ -1,0 +1,184 @@
+{
+  "check_2019.csv": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/albertovidalrod/electricity-consumption-uk-20092022?datasetVersionNumber=85",
+    "member": "historic_demand_year_2019.csv",
+    "sha256": "8bd3ea1d6dd1a8cc42179cc44717b2ce4714edb04da97f9e1adc155f8016cd59"
+  },
+  "check_2020.csv": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/albertovidalrod/electricity-consumption-uk-20092022?datasetVersionNumber=85",
+    "member": "historic_demand_year_2020.csv",
+    "sha256": "6c35dd5d83085d34a51b3908f60a287a71a7e2ea558ef720f06033e6bcd63d60"
+  },
+  "era5_birmingham.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.4862&longitude=-1.8904&start_date=2019-01-01&end_date=2025-12-31&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "e09df576760bdeb048fc893e95aec8ae85b038e0bff50cf796be9070a9dd1d0c"
+  },
+  "era5_bristol.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4545&longitude=-2.5879&start_date=2019-01-01&end_date=2025-12-31&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "400725e8d47cbc8c42183aea83b330e17e05af0aa6c905553f3ddebbe1f8ad04"
+  },
+  "era5_cardiff.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4816&longitude=-3.1791&start_date=2019-01-01&end_date=2025-12-31&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "de7cf2cd6dee1e510e0b07f557d5fa6d210d44ca37a270f0666c9d4378ddd925"
+  },
+  "era5_edinburgh.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.9533&longitude=-3.1883&start_date=2019-01-01&end_date=2025-12-31&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "7b3f6c1cc5a074718a08a7d9c5344ac92e1995498619b954126da5b6e5c72951"
+  },
+  "era5_glasgow.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.8642&longitude=-4.2518&start_date=2019-01-01&end_date=2025-12-31&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "68ef289c89794085bfbdb2d427752c1ceda0c539ed81d0c4334e8b4b20acdb50"
+  },
+  "era5_london.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=2019-01-01&end_date=2025-12-31&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "48556137e31ecaa8d5a3a17f417068c6546c6e7f520284c2150f1c234df6afd2"
+  },
+  "era5_manchester.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.4808&longitude=-2.2426&start_date=2019-01-01&end_date=2025-12-31&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "fef6d878ed8704ed257f93c1a2edd2287aa2928b5fb003a0664718326bd550d5"
+  },
+  "era5_newcastle.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.9783&longitude=-1.6178&start_date=2019-01-01&end_date=2025-12-31&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "332ca8d8751c4b1bdc17f45e52bf2398dd18168ed060bf2dee5eb0c18b86a5eb"
+  },
+  "ext_era5_birmingham.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.4862&longitude=-1.8904&start_date=2026-01-01&end_date=2026-09-30&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "a11ec6f64d699ad4fe5564d0a8122e43b79e17aa54fcaa10c805e7168445170b"
+  },
+  "ext_era5_bristol.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4545&longitude=-2.5879&start_date=2026-01-01&end_date=2026-09-30&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "a9d36cf72afb782be2baf9c47b8f68ab109b54219dabb2f92df0bae0a6aa8220"
+  },
+  "ext_era5_cardiff.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.4816&longitude=-3.1791&start_date=2026-01-01&end_date=2026-09-30&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "ea0ed8d1494a7b09ae995e6b11fcda64bb573edd101d290f0dd8553d8b64f2a8"
+  },
+  "ext_era5_edinburgh.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.9533&longitude=-3.1883&start_date=2026-01-01&end_date=2026-09-30&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "fe5ee27b0dbbec60a5e17706c155aea2c813dc7c20a74ffe98813aa583dbc071"
+  },
+  "ext_era5_glasgow.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.8642&longitude=-4.2518&start_date=2026-01-01&end_date=2026-09-30&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "457bd89540212871194a1ab9ab676a11ab7fa523197d073e149b2e6f7b0ea5d3"
+  },
+  "ext_era5_london.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074&longitude=-0.1278&start_date=2026-01-01&end_date=2026-09-30&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "a775c81c947273ebde7dae29b2202130025d181a70287e931e9eed1abc20f2be"
+  },
+  "ext_era5_manchester.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.4808&longitude=-2.2426&start_date=2026-01-01&end_date=2026-09-30&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "e51c05bc463ba6f8808ceab65dda9194adf0a760da74894939127a0c01396d2b"
+  },
+  "ext_era5_newcastle.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.9783&longitude=-1.6178&start_date=2026-01-01&end_date=2026-09-30&models=era5&hourly=temperature_2m&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "e53997401eec80d4b48597e119f3bc022f39cb883610a6b3e3ca93a42fbc0b95"
+  },
+  "ext_gfs_global_birmingham.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=52.4862&longitude=-1.8904&start_date=2026-01-01&end_date=2026-09-30&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "79739a1c6c1f2c65b84f5e24da9fb0193651ca0c392aea370317d925121c9ab8"
+  },
+  "ext_gfs_global_bristol.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=51.4545&longitude=-2.5879&start_date=2026-01-01&end_date=2026-09-30&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "35c0cb6deb66404f4769b6a151d848cc20d475f75fa87ac31f210ef86b473732"
+  },
+  "ext_gfs_global_cardiff.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=51.4816&longitude=-3.1791&start_date=2026-01-01&end_date=2026-09-30&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "077675e8bce15cb0a055a2cfda11d0da5e1b2320f691d6e1bce6eb5d45a57e36"
+  },
+  "ext_gfs_global_edinburgh.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=55.9533&longitude=-3.1883&start_date=2026-01-01&end_date=2026-09-30&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "29193db5b21cc5a7978b1d93f60a67828f01144f0e4e19c9eb516bc88db3f28f"
+  },
+  "ext_gfs_global_glasgow.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=55.8642&longitude=-4.2518&start_date=2026-01-01&end_date=2026-09-30&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "dc338805ea44b65d5c1d51afc588f0cd1d544273321545a518d7072e31d6e358"
+  },
+  "ext_gfs_global_london.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=51.5074&longitude=-0.1278&start_date=2026-01-01&end_date=2026-09-30&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "690227fada6b12b9a8a304fd3db2cfd6096946f6c98bda9f66ab6200cb1e1bd6"
+  },
+  "ext_gfs_global_manchester.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=53.4808&longitude=-2.2426&start_date=2026-01-01&end_date=2026-09-30&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "3b7e2f9c71bbd6bd2dd0e7f8b60b375611ec2af4e697bc9c205a760388e358ea"
+  },
+  "ext_gfs_global_newcastle.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=54.9783&longitude=-1.6178&start_date=2026-01-01&end_date=2026-09-30&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "724aa46fa72ecb34ea595ec3c08b59a20ac27e4938cc30235e8ebb78a49cd016"
+  },
+  "gfs_global_birmingham.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=52.4862&longitude=-1.8904&start_date=2024-01-01&end_date=2025-12-31&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "57a03f8a06825048fdd6c8692693803937337789df07940e9aea099ebc8b9bcc"
+  },
+  "gfs_global_bristol.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=51.4545&longitude=-2.5879&start_date=2024-01-01&end_date=2025-12-31&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "953c994c2083d2354af444c6ff3058231736e1e2ddc606eeda2ef5d79bd600c5"
+  },
+  "gfs_global_cardiff.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=51.4816&longitude=-3.1791&start_date=2024-01-01&end_date=2025-12-31&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "3ac9bccb86548ed696c91695e724c1d07287f6f20cf88b5348a64059ab962a16"
+  },
+  "gfs_global_edinburgh.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=55.9533&longitude=-3.1883&start_date=2024-01-01&end_date=2025-12-31&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "80b9fedb9d69d1c04f127d3a6d270f206772aefa771b49c7731a52c174bb8a8f"
+  },
+  "gfs_global_glasgow.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=55.8642&longitude=-4.2518&start_date=2024-01-01&end_date=2025-12-31&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "6e019c864d446537ca6c5eacc320a50f075a9ee7899a55db534574edb6bca0b1"
+  },
+  "gfs_global_london.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=51.5074&longitude=-0.1278&start_date=2024-01-01&end_date=2025-12-31&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "4625b3abb1746d4667ad66e344fdf891fd2bba6c350562877ea3ad9c1d185fb6"
+  },
+  "gfs_global_manchester.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=53.4808&longitude=-2.2426&start_date=2024-01-01&end_date=2025-12-31&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "9bcbb0f9b9cf511a5b13cfb652bcd4d7dd51c772e146f77edad6701ee1d6779f"
+  },
+  "gfs_global_newcastle.json": {
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=54.9783&longitude=-1.6178&start_date=2024-01-01&end_date=2025-12-31&models=gfs_global&hourly=temperature_2m_previous_day1%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day7&timezone=UTC&temperature_unit=celsius&cell_selection=nearest&elevation=nan",
+    "sha256": "a26ce72c50a892f98b00fc3b6843cab02bcb1c82ae11841f988a116383e59c76"
+  },
+  "holidays.json": {
+    "url": "https://www.gov.uk/bank-holidays.json",
+    "sha256": "550f9e978d756b453d09d27cebda9783ea8398c8c3f27201db7a03239524f640"
+  },
+  "mirror0_demanddata_2021.csv": {
+    "url": "https://raw.githubusercontent.com/roodruh/neso-demand-forecasting/4f4ef3b5df2b10b78c5cac3d4cf79835e80c1872/data/raw/demanddata_2021.csv",
+    "sha256": "d880d9917d847ec8ece2309fe2dce22ee1f4f234d9a67c4684a7da5b3b8e2745"
+  },
+  "mirror0_demanddata_2022.csv": {
+    "url": "https://raw.githubusercontent.com/roodruh/neso-demand-forecasting/4f4ef3b5df2b10b78c5cac3d4cf79835e80c1872/data/raw/demanddata_2022.csv",
+    "sha256": "8b133c5a1933564aeec63db47945564a01f799cf96d16c2acdad30992694621e"
+  },
+  "mirror0_demanddata_2023.csv": {
+    "url": "https://raw.githubusercontent.com/roodruh/neso-demand-forecasting/4f4ef3b5df2b10b78c5cac3d4cf79835e80c1872/data/raw/demanddata_2023.csv",
+    "sha256": "864155d5b98de846eb7cf31a43e2d4a62cd075b86a99df2ed1aba861dafd9b0d"
+  },
+  "mirror0_demanddata_2024.csv": {
+    "url": "https://raw.githubusercontent.com/roodruh/neso-demand-forecasting/4f4ef3b5df2b10b78c5cac3d4cf79835e80c1872/data/raw/demanddata_2024.csv",
+    "sha256": "a4d37bb3b3eca7b5891e768597eeeedd0e1c0ddb184ec0bb39fe88413f148e3d"
+  },
+  "mirror0_demanddata_2025.csv": {
+    "url": "https://raw.githubusercontent.com/roodruh/neso-demand-forecasting/4f4ef3b5df2b10b78c5cac3d4cf79835e80c1872/data/raw/demanddata_2025.csv",
+    "sha256": "69699cffbf6104b38ea6821dfadd77cdf81bcc198d0a6ca4bb86a4fe4ac8212c"
+  },
+  "mirror15_demanddata_2025.csv": {
+    "url": "https://raw.githubusercontent.com/y-ylcn/uk-electricity-tableau-analytics/01efbb7e2119dd9c20bee5d9dbbb96e1994e9c7a/data/raw/neso/demanddata_2025.csv",
+    "sha256": "8b8be946bbb084bc28fbf95a71fad0fceb5543b98e02755235130a42beaee4e0"
+  },
+  "mirror15_demanddataupdate_2026.csv": {
+    "url": "https://raw.githubusercontent.com/y-ylcn/uk-electricity-tableau-analytics/01efbb7e2119dd9c20bee5d9dbbb96e1994e9c7a/data/raw/neso/demanddataupdate_2026.csv",
+    "sha256": "f0b2a274301c10d940b829c2efa08aa2ff0ece27d07003f53810468071a25aa4"
+  },
+  "mirror16_demand_2026.csv": {
+    "url": "https://raw.githubusercontent.com/SanketCSakhare/gb-grid-flexibility-decision-lab/23d02a8d30e8276d3a6a4f800eb53ec1ac783ffd/data/raw/demand_2026.csv",
+    "sha256": "0d4e3086b0c6791d36de67ca2c1fb5dece36eba168eb2dc0c671b381499b4a5f"
+  },
+  "mirror20_neso_day_ahead_forecast_performance.csv": {
+    "url": "https://raw.githubusercontent.com/Jagann396/gb-day-ahead-demand-forecast/3dc7878149d45d8a2ee159f454b359cc75efb7c8/data/neso_day_ahead_forecast_performance.csv",
+    "sha256": "a84f8fd1fb288a0e103639920e6595841644278927abf55e6521ad77b73c3f1f"
+  },
+  "mirror8_demanddata_2014_2025_combined.csv": {
+    "url": "https://raw.githubusercontent.com/letemCODE/Time-Series-Prediction-with-Prophet-UKEnergyDEMAND-NESO/b2f97de94dfef288d887f550631a6dc4654574e3/demanddata_2014_2025_combined.csv",
+    "sha256": "341240e9963231a6e4746e2c1702c88179b72688989a9537312604c6ca4dfbed"
+  }
+}
