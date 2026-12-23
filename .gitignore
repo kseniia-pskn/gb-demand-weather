@@ -1,0 +1,13 @@
+/raw/
+/out/
+/hourly.csv
+/extension.csv
+/.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.DS_Store
+.env
+*.zip
+*.docx
+*.pdf
